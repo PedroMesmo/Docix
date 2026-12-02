@@ -11,8 +11,8 @@
 </head>
 <body class="pagina-produtos">
 
-    //Conexão com o banco de dados
     <%
+        //Conexão com o banco de dados
         String database = "doces";
         String endereco = "jdbc:mysql://localhost:3306/" + database;
         String usuario = "root";
