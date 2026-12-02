@@ -1,5 +1,5 @@
 # Web Standards - Sprint 3 - Segundo Semestre de 2026
 
-Texto
-
+##Tela principal
 ![Captura de tela](imagens/Captura-1.png)
+
